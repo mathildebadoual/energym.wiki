@@ -1,5 +1,6 @@
 # [Installation](https://github.com/mathildebadoual/energym/wiki/installation)
 # [Environments](https://github.com/mathildebadoual/energym/wiki/environments)
 ### [Grid Scale](https://github.com/mathildebadoual/energym/wiki/grid_scale)
+##### [Grid Scale](https://github.com/mathildebadoual/energym/wiki/grid_scale)
 ### [Battery Cell](https://github.com/mathildebadoual/energym/wiki/battery_cell)
 # [Contribute](https://github.com/mathildebadoual/energym/wiki/contribute)
