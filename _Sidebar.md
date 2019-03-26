@@ -1,3 +1,3 @@
-# [Installation ](https://github.com/mathildebadoual/energym/wiki/Installation)on
+# [Installation](https://github.com/mathildebadoual/energym/wiki/Installation)on
 # Environments
 # Contribute
