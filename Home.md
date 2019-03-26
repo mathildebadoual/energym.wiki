@@ -1,2 +1,2 @@
-# EnerGym : Gym environment for energy systems
+EnerGym : Gym environment for energy systems
 
