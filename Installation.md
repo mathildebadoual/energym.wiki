@@ -1,6 +1,3 @@
-# Installation 
-
-
 To install the package clone the repository on your computer: 
 
 ```bash
